@@ -124,7 +124,7 @@ kbd{font:600 14px Inter,sans-serif;border:1px solid var(--line);border-bottom-wi
 .nl small{display:block;color:var(--soft);font-size:14px}
 .nl b{font:800 21px/1.3 Literata,Georgia,serif}.nl b mark{background:none;color:var(--red)}
 @media(max-width:860px){.nl{grid-template-columns:minmax(0,1fr)}}
-.hist{background:var(--blue2)}
+.hist{background:var(--bg);border-bottom:1px solid var(--line)}
 .old .row{display:grid;grid-template-columns:72px minmax(0,1fr);gap:2px 16px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
 .old .row .ex{grid-row:span 2;font:800 36px/1 Literata,Georgia,serif}
 .old .row small{color:var(--soft);font-size:14px}
@@ -138,7 +138,7 @@ footer b{font:800 30px Literata,Georgia,serif}
 </style>
 </head>
 <body>
-<nav><div class="in"><b>ǧ</b><div class="scroll"><a href="#proc">Proč</a><a href="#historie">Historie</a><a href="#manifest">Manifest</a><a href="#pravidla">Pravidla</a><a href="#slovnik">Slovník</a><a href="#jmena">Jména</a><a href="#plan">Plán</a><a href="#prevodnik">Převodník</a><a href="#otazky">Otázky</a></div></div></nav>
+<nav><div class="in"><b>ǧ</b><div class="scroll"><a href="#proc">Proč</a><a href="#manifest">Manifest</a><a href="#pravidla">Pravidla</a><a href="#slovnik">Slovník</a><a href="#jmena">Jména</a><a href="#plan">Plán</a><a href="#prevodnik">Převodník</a><a href="#historie">Historie</a><a href="#otazky">Otázky</a></div></div></nav>
 
 <header class="band hero"><div class="in">
 <div>
@@ -173,15 +173,6 @@ footer b{font:800 30px Literata,Georgia,serif}
 <div><big>c · č</big><small>dnes bez znělého páru</small></div>
 <div class="new"><big>dž → ǧ</big><small>znělý pár k č, jedním znakem</small></div>
 </div>
-</div></section>
-
-<section id="historie" class="band hist"><div class="in two">
-<div><h2>Historické okénko: háček nad g tu už byl</h2>
-<p>Ve starém bratrském pravopisu, který platil od 16. století až do národního obrození, se písmenem g psala hláska j. Psalo se <span class="ex">gako</span> místo jako a <span class="ex">gſem</span> místo jsem. Pro skutečné g proto bylo potřeba písmeno odlišit znaménkem nad ním.</p>
-<p>Toto znaménko zavedl ve druhé polovině 16. století Jan Blahoslav. Nejčastěji to byla tečka (<span class="ex">ġ</span>), ale anglická Wikipedie uvádí i háček: <span class="ex">ǧ</span> se v češtině a slovenštině pro hlásku g používalo až do poloviny 19. století. Pak se j ustálilo jako j, g jako g a znaménko nad g zmizelo.</p>
-<p>Naše ǧ tedy není novinka, jen se vrací s novou výslovností.</p></div>
-<div class="old"><div class="row"><span class="ex">g</span><small>tehdy hláska j</small><b>gako = jako</b></div><div class="row"><span class="ex">ġ, ǧ</span><small>tehdy hláska g</small><b>dnešní g</b></div><div class="row n"><span class="ex">ǧ</span><small>nově hláska dž</small><b>ǧus = džus</b></div>
-<p class="note">Zdroje: P. Kosek, heslo <a href="https://www.czechency.org/slovnik/BRATRSK%C3%9D%20PRAVOPIS">Bratrský pravopis</a> v CzechEncy; Wikipedie, <a href="https://en.wikipedia.org/wiki/%C7%A6">Ǧ</a>.</p></div>
 </div></section>
 
 <section id="manifest" class="band man"><div class="in">
@@ -256,6 +247,15 @@ footer b{font:800 30px Literata,Georgia,serif}
 <div class="pane"><div class="lab">V novém pravopisu</div><div id="out" aria-live="polite"></div><div class="btns"><button class="btn p" id="copy" type="button">Kopírovat výsledek</button><button class="btn" id="cg" type="button">Kopírovat znak ǧ</button><button class="btn" id="cG" type="button">Kopírovat Ǧ</button></div></div>
 </div>
 <p class="note" style="margin-top:14px">Ukázkový text je vymyšlený. Podtržená místa převodník nechal být podle pravidla 3. Při převodu zpět se z biologie stane biolodžie. To není chyba, ale jedna ze dvou přípustných výslovností. Podobu s y převodník zpět nepřevádí, protože by z gymnázia udělal gimnázium.</p>
+</div></section>
+
+<section id="historie" class="band hist"><div class="in two">
+<div><h2>Historické okénko: háček nad g tu už byl</h2>
+<p>Ve starém bratrském pravopisu, který platil od 16. století až do národního obrození, se písmenem g psala hláska j. Psalo se <span class="ex">gako</span> místo jako a <span class="ex">gſem</span> místo jsem. Pro skutečné g proto bylo potřeba písmeno odlišit znaménkem nad ním.</p>
+<p>Toto znaménko zavedl ve druhé polovině 16. století Jan Blahoslav. Nejčastěji to byla tečka (<span class="ex">ġ</span>), ale anglická Wikipedie uvádí i háček: <span class="ex">ǧ</span> se v češtině a slovenštině pro hlásku g používalo až do poloviny 19. století. Pak se j ustálilo jako j, g jako g a znaménko nad g zmizelo.</p>
+<p>Naše ǧ tedy není novinka, jen se vrací s novou výslovností.</p></div>
+<div class="old"><div class="row"><span class="ex">g</span><small>tehdy hláska j</small><b>gako = jako</b></div><div class="row"><span class="ex">ġ, ǧ</span><small>tehdy hláska g</small><b>dnešní g</b></div><div class="row n"><span class="ex">ǧ</span><small>nově hláska dž</small><b>ǧus = džus</b></div>
+<p class="note">Zdroje: P. Kosek, heslo <a href="https://www.czechency.org/slovnik/BRATRSK%C3%9D%20PRAVOPIS">Bratrský pravopis</a> v CzechEncy; Wikipedie, <a href="https://en.wikipedia.org/wiki/%C7%A6">Ǧ</a>.</p></div>
 </div></section>
 
 <section id="otazky" class="band"><div class="in two">
