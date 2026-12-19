@@ -290,7 +290,7 @@ else{html+=esc(c);plain+=c}}
 return{html,plain,n,k,y}}
 let last='';
 document.getElementById('words').innerHTML=Object.entries(W).map(([w,d])=>`<div><svg viewBox="0 0 120 90" aria-hidden="true">${d}</svg><p><s>${w}</s><b>${conv(w,'a',true,false).html}</b></p></div>`).join('');
-const N=[['John Lennon','','Ǧon Lenon'],['George Harrison','','Ǧorǧ Herison'],['Michael Jackson','','Majkl Gěkson'],['Jimi Hendrix','','Gimi Hendrix'],['Jennifer Lopez','','Gěnifer Lopez'],['James Bond','','Ǧejms Bond'],['Johnny Depp','','Ǧoni Dep'],['Angelina Jolie','','Engělina Ǧolí'],['Джугашвили','Džugašvili','Ǧugašvili']];
+const N=[['John Lennon','','Ǧon Lenon'],['George Harrison','','Ǧorǧ Herison'],['Michael Jackson','','Majkl Gěkson'],['Jimi Hendrix','','Gimi Hendrix'],['Jennifer Lopez','','Gěnifer Lopez'],['James Bond','','Gějms Bond'],['Johnny Depp','','Ǧoni Dep'],['Angelina Jolie','','Engělina Ǧolí'],['Джугашвили','Džugašvili','Ǧugašvili']];
 document.getElementById('nl').innerHTML=N.map(([o,a,b])=>`<div><small>${o}${a?' · dnes '+a:''}</small><b>${b.replace(/Ǧ|ǧ|G(?=[iíě])|g(?=[iíě])/g,'<mark>$&</mark>')}</b></div>`).join('');
 function run(){const r=conv(src.value,dir,pref.checked,$('hy').checked);out.innerHTML=r.html||'&nbsp;';last=r.plain;
 stat.innerHTML=dir==='a'?`<b>${r.n}</b> změn${r.k?`, výjimky ponechány: ${r.k}`:''}${r.y?`, tvrdé gy: ${r.y}`:''}, ušetřeno ${r.n} znaků`:`<b>${r.n}</b> změn`;}
